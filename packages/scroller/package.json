@@ -1,6 +1,6 @@
 {
   "name": "@leafer-in/scroller",
-  "version": "1.0.1",
+  "version": "2.0.1-beta.3",
   "description": "@leafer-in/scroller",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -14,7 +14,11 @@
   "types": "types/index.d.ts",
   "unpkg": "dist/scroller.min.js",
   "jsdelivr": "dist/scroller.min.js",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-in.git"
@@ -30,8 +34,8 @@
     "leaferjs"
   ],
   "peerDependencies": {
-    "@leafer-ui/core": "^1.9.10",
-    "@leafer-ui/interface": "^1.9.10",
-    "@leafer-in/interface": "^1.9.10"
+    "@leafer-ui/core": "workspace:*",
+    "@leafer-ui/interface": "workspace:*",
+    "@leafer-in/interface": "workspace:*"
   }
 }

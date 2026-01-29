@@ -1,11 +1,15 @@
 {
   "name": "leafer-in",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
   "main": "src/index.ts",
   "types": "types/index.d.ts",
-  "files": ["src","types", "dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-in"
@@ -30,24 +34,24 @@
     "engine"
   ],
   "dependencies": {
-    "@leafer-in/editor": "2.0.0",
-    "@leafer-in/text-editor": "2.0.0",
-    "@leafer-in/viewport": "2.0.0",
-    "@leafer-in/view": "2.0.0",
-    "@leafer-in/scroll": "2.0.0",
-    "@leafer-in/html": "2.0.0",
-    "@leafer-in/arrow": "2.0.0",
-    "@leafer-in/flow": "2.0.0",
-    "@leafer-in/animate": "2.0.0",
-    "@leafer-in/motion-path": "2.0.0",
-    "@leafer-in/state": "2.0.0",
-    "@leafer-in/robot": "2.0.0",
-    "@leafer-in/find": "2.0.0",
-    "@leafer-in/export": "2.0.0",
-    "@leafer-in/filter": "2.0.0",
-    "@leafer-in/color": "2.0.0",
-    "@leafer-in/resize": "2.0.0",
-    "@leafer-in/bright": "2.0.0",
-    "@leafer-in/interface": "2.0.0"
+    "@leafer-in/editor": "workspace:*",
+    "@leafer-in/text-editor": "workspace:*",
+    "@leafer-in/viewport": "workspace:*",
+    "@leafer-in/view": "workspace:*",
+    "@leafer-in/scroll": "workspace:*",
+    "@leafer-in/html": "workspace:*",
+    "@leafer-in/arrow": "workspace:*",
+    "@leafer-in/flow": "workspace:*",
+    "@leafer-in/animate": "workspace:*",
+    "@leafer-in/motion-path": "workspace:*",
+    "@leafer-in/state": "workspace:*",
+    "@leafer-in/robot": "workspace:*",
+    "@leafer-in/find": "workspace:*",
+    "@leafer-in/export": "workspace:*",
+    "@leafer-in/filter": "workspace:*",
+    "@leafer-in/color": "workspace:*",
+    "@leafer-in/resize": "workspace:*",
+    "@leafer-in/bright": "workspace:*",
+    "@leafer-in/interface": "workspace:*"
   }
 }

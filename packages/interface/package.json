@@ -1,12 +1,16 @@
 {
   "name": "@leafer-in/interface",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "description": "@leafer-in/interface",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
   "main": "src/index.ts",
   "types": "types/index.d.ts",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-in.git"
@@ -21,7 +25,7 @@
     "leaferjs"
   ],
   "peerDependencies": {
-    "@leafer-ui/interface": "^2.0.0",
-    "@leafer/interface": "^2.0.0"
+    "@leafer-ui/interface": "workspace:*",
+    "@leafer/interface": "workspace:*"
   }
 }
